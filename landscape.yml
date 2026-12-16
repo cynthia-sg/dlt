@@ -1802,7 +1802,12 @@ landscape:
             name: Matter Labs (member)
             homepage_url: https://matterlabs.dev/
             logo: matter_labs_member.svg
-            description: Our team of world-class engineers, researchers, and technical experts are redefining the limits of blockchain scalability with cutting-edge ZK cryptography. We believe that ZK is the most viable technology to enable the mainstream adoption of public blockchains.
+            description: |-
+              Our team of world-class engineers, researchers, and technical experts are redefining the limits of blockchain scalability with cutting-edge ZK cryptography. We believe that ZK is the most viable technology to enable the mainstream adoption of public blockchains.
+
+              --- Merged Data:
+
+              Matter Labs is scaling Ethereum with zero knowledge proofs, enabling mainstream adoption of cryptocurrencies.
             crunchbase: https://www.crunchbase.com/organization/matter-labs
           - item:
             name: MediConCen Limited (member)
@@ -1951,6 +1956,12 @@ landscape:
             twitter: https://twitter.com/StellarOrg
             extra:
               linkedin_url: https://www.linkedin.com/company/stellar-development-foundation
+          - item:
+            name: Succinct (member)
+            homepage_url: https://succinct.xyz/
+            logo: succinct_member.svg
+            description: Succinct builds zero-knowledge infrastructure that proves what’s real—bringing verifiable computation and content authenticity to AI, media, and digital systems.
+            crunchbase: https://www.crunchbase.com/organization/succinct
           - item:
             name: Sui (member)
             homepage_url: https://sui.io/
